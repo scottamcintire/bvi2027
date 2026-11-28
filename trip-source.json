@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "brand": "BVI 2027",
+    "yacht": "Andiamo Tutti",
+    "tagline": "",
+    "place": "British Virgin Islands",
+    "datesLabel": "January 5–10, 2027",
+    "datesShort": "Jan 5–10",
+    "utcOffsetHours": -4,
+    "charterStart": "2027-01-05",
+    "charterEnd": "2027-01-10",
+    "travelDay": "2027-01-03",
+    "nights": 5,
+    "guests": 6
+  },
+  "yacht": {
+    "name": "Andiamo Tutti",
+    "model": "2023 Leopard 50",
+    "cabins": 3,
+    "guests": 6,
+    "style": "Private crewed charter · all-inclusive with crew and chef",
+    "heroImage": "assets/img/hero-aerial.webp",
+    "heroImageAlt": "Andiamo Tutti, a Leopard 50 catamaran, at anchor in the British Virgin Islands"
+  },
+  "suggestions": {
+    "formId": null,
+    "categoryEntry": null,
+    "categories": [
+      "Breakfast",
+      "Lunch",
+      "Dinner",
+      "Dessert",
+      "Snacks/Appetizers",
+      "Beer",
+      "Wine",
+      "Cocktails",
+      "Non-alcoholic",
+      "Itinerary/Activities",
+      "Other"
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "date": "2027-01-05",
+      "label": "Tue · Jan 5",
+      "place": "Norman Island",
+      "anchorage": "The Bight",
+      "underway": "~1–1.5 hr",
+      "lead": "Board the yacht and sail to The Bight.",
+      "highlights": [
+        "Welcome aboard Andiamo Tutti",
+        "Lunch aboard, depending on boarding time",
+        "Snorkel the Norman Island Caves",
+        "Sunset and dinner aboard"
+      ],
+      "optional": [
+        "The Willy T floating bar"
+      ],
+      "lat": 18.3147,
+      "lon": -64.6188
+    },
+    {
+      "day": 2,
+      "date": "2027-01-06",
+      "label": "Wed · Jan 6",
+      "place": "Cooper Island",
+      "anchorage": "Manchioneel Bay",
+      "underway": "~1.5–2 hr",
+      "lead": "Snorkeling and Cooper Island Beach Club.",
+      "highlights": [
+        "Snorkel The Indians",
+        "Swim and paddleboard",
+        "Cocktails at Cooper Island Beach Club",
+        "Sunset"
+      ],
+      "optional": [
+        "Salt Island and the wreck of the RMS Rhone, if conditions and activity suitability allow"
+      ],
+      "lat": 18.3859,
+      "lon": -64.5118
+    },
+    {
+      "day": 3,
+      "date": "2027-01-07",
+      "label": "Thu · Jan 7",
+      "place": "Virgin Gorda",
+      "anchorage": "North Sound",
+      "underway": "~2–3 hr",
+      "lead": "Visit The Baths early, then sail to North Sound.",
+      "highlights": [
+        "Early visit to The Baths — granite grottoes and Devil's Bay",
+        "Saba Rock",
+        "Bitter End Yacht Club",
+        "Dinner aboard"
+      ],
+      "optional": [
+        "Tarpon feeding, subject to schedule"
+      ],
+      "note": "If sea conditions prevent safe water access at The Baths, land access via Spanish Town.",
+      "lat": 18.5031,
+      "lon": -64.3578
+    },
+    {
+      "day": 4,
+      "date": "2027-01-08",
+      "label": "Fri · Jan 8",
+      "place": "Marina Cay",
+      "anchorage": "or a sheltered nearby anchorage",
+      "underway": "~1.5–2 hr",
+      "lead": "Flexible day for swimming, snorkeling and relaxing.",
+      "highlights": [
+        "Water sports",
+        "Lunch aboard",
+        "Relax on the boat",
+        "Dinner aboard"
+      ],
+      "optional": [
+        "Reef snorkeling at The Dogs"
+      ],
+      "note": "Flexible day.",
+      "lat": 18.461,
+      "lon": -64.5253
+    },
+    {
+      "day": 5,
+      "date": "2027-01-09",
+      "label": "Sat · Jan 9",
+      "place": "Jost Van Dyke",
+      "anchorage": "Great Harbour",
+      "underway": "~2–3 hr",
+      "lead": "Beach stops and bars, conditions permitting.",
+      "highlights": [
+        "Final dinner aboard"
+      ],
+      "optional": [
+        "Monkey Point",
+        "Sandy Spit",
+        "White Bay and a Soggy Dollar Painkiller",
+        "Foxy's, if desired"
+      ],
+      "note": "We may spend the final night in Soper's Hole instead if the next morning's transfer requires it.",
+      "lat": 18.443,
+      "lon": -64.7513
+    },
+    {
+      "day": 6,
+      "date": "2027-01-10",
+      "label": "Sun · Jan 10",
+      "place": "West End",
+      "anchorage": "Return to Tortola",
+      "underway": "~45–60 min",
+      "lead": "Breakfast and return to West End.",
+      "highlights": [
+        "Early breakfast",
+        "Disembarkation",
+        "Transfer coordinated for flights"
+      ],
+      "optional": [],
+      "note": "About 45–60 minutes underway if departing Great Harbour. Captain to optimize the actual route and timing.",
+      "lat": 18.3875,
+      "lon": -64.7013
+    }
+  ],
+  "itineraryNotes": [
+    "Proposed route — captain and weather dependent, not a confirmed schedule.",
+    "Underway times are rough estimates that exclude stops and may vary.",
+    "Anegada is skipped on this five-night charter."
+  ],
+  "mapPlaces": {
+    "start": {
+      "name": "West End · Soper's Hole",
+      "lat": 18.3875,
+      "lon": -64.7013
+    },
+    "stops": [
+      {
+        "name": "The Indians",
+        "lat": 18.328,
+        "lon": -64.627,
+        "side": "w"
+      },
+      {
+        "name": "RMS Rhone",
+        "lat": 18.3667,
+        "lon": -64.5367,
+        "side": "w"
+      },
+      {
+        "name": "The Baths",
+        "lat": 18.4294,
+        "lon": -64.4454,
+        "side": "w"
+      },
+      {
+        "name": "The Dogs",
+        "lat": 18.485,
+        "lon": -64.464,
+        "side": "n"
+      },
+      {
+        "name": "Monkey Point",
+        "lat": 18.4705,
+        "lon": -64.582,
+        "side": "n"
+      },
+      {
+        "name": "Sandy Spit",
+        "lat": 18.4497,
+        "lon": -64.7085,
+        "side": "e"
+      },
+      {
+        "name": "White Bay",
+        "lat": 18.4426,
+        "lon": -64.764,
+        "side": "s"
+      }
+    ]
+  },
+  "food": {
+    "intro": "We plan to eat most or all meals aboard: breakfast, light lunches, appetizers, dinner and dessert. Menus are suggestions for the chef.",
+    "rhythm": [
+      {
+        "time": "Early",
+        "title": "Coffee",
+        "text": "Ready for early risers."
+      },
+      {
+        "time": "~8:30 AM",
+        "title": "Breakfast",
+        "text": "Continental or cooked breakfast."
+      },
+      {
+        "time": "~12:30–1:00",
+        "title": "Light lunch",
+        "text": "Light meals."
+      },
+      {
+        "time": "Sunset",
+        "title": "Appetizers",
+        "text": "Rotating appetizers with cocktails."
+      },
+      {
+        "time": "~7:00–7:30 PM",
+        "title": "Dinner",
+        "text": "Dinner and dessert."
+      }
+    ],
+    "rhythmNote": "All meal times are flexible around each day's plans.",
+    "breakfast": {
+      "groups": [
+        {
+          "name": "Fruit, yogurt & cereal",
+          "items": [
+            "Tropical fruit",
+            "Berries",
+            "Greek yogurt",
+            "Granola",
+            "Oatmeal"
+          ]
+        },
+        {
+          "name": "Eggs & breakfast meats",
+          "items": [
+            "Eggs Benedict",
+            "Omelets",
+            "Breakfast sandwiches",
+            "Bacon",
+            "Sausage"
+          ]
+        },
+        {
+          "name": "Pancakes & pastries",
+          "items": [
+            "French toast",
+            "Pancakes",
+            "Waffles",
+            "Pastries",
+            "Muffins"
+          ]
+        }
+      ],
+      "also": "Coffee and juice; alternate continental and cooked breakfasts."
+    },
+    "lunch": [
+      "Blackened fish tacos with mango salsa",
+      "Grilled chicken Caesar salad",
+      "Grilled mahi-mahi sandwiches",
+      "Mediterranean chicken wraps",
+      "Tuna poke bowls, if appropriate",
+      "Gourmet sandwiches",
+      "Caribbean jerk chicken salad"
+    ],
+    "proteins": [
+      "Mahi-mahi",
+      "Tuna",
+      "Snapper or grouper (if tolerated)",
+      "Filet mignon",
+      "Chicken",
+      "Pork tenderloin"
+    ],
+    "sides": [
+      "Grilled asparagus",
+      "Brussels sprouts",
+      "Green beans",
+      "Caesar salad",
+      "Mediterranean salad",
+      "Seasonal vegetables",
+      "Roasted potatoes",
+      "Coconut rice"
+    ],
+    "snacks": {
+      "everyday": [
+        "Chips, salsa and guacamole",
+        "Nuts",
+        "Fruit",
+        "Hummus and pita",
+        "Cheese and crackers",
+        "Cookies"
+      ],
+      "sunset": [
+        "Charcuterie",
+        "Bruschetta",
+        "Caprese skewers",
+        "Seared tuna bites (if tolerated)"
+      ],
+      "note": "Different appetizers each evening."
+    },
+    "dinners": [
+      {
+        "key": "jan5",
+        "date": "Tue, Jan 5",
+        "dish": "Grilled mahi-mahi",
+        "with": "mango salsa and coconut rice"
+      },
+      {
+        "key": "jan6",
+        "date": "Wed, Jan 6",
+        "dish": "Filet mignon",
+        "with": "roasted potatoes and asparagus"
+      },
+      {
+        "key": "jan7",
+        "date": "Thu, Jan 7",
+        "dish": "Caribbean-style grilled snapper or grouper",
+        "with": "vegetables and rice"
+      },
+      {
+        "key": "jan8",
+        "date": "Fri, Jan 8",
+        "dish": "Pan-seared chicken or finfish",
+        "with": "over lemon-herb risotto"
+      },
+      {
+        "key": "jan9",
+        "date": "Sat, Jan 9",
+        "dish": "Filet and grilled mahi-mahi",
+        "with": "or the chef's signature dinner"
+      }
+    ],
+    "desserts": [
+      "Key lime pie",
+      "Crème brûlée",
+      "Chocolate lava cake",
+      "Cheesecake",
+      "Homemade ice cream",
+      "Sorbet",
+      "Warm brownies"
+    ],
+    "dessertNote": "Served with dinner.",
+    "dietaryNote": "Dietary needs or allergies? Please send them privately to the organizer — not through the suggestion form — so they reach the chef directly."
+  },
+  "drinks": {
+    "intro": "Standard bar included. The crew may substitute similar brands based on availability.",
+    "split": [
+      {
+        "name": "Beer",
+        "pct": 40
+      },
+      {
+        "name": "Liquor & cocktails",
+        "pct": 40
+      },
+      {
+        "name": "Wine",
+        "pct": 20
+      }
+    ],
+    "splitNote": "Suggested stocking mix, not a drinking target.",
+    "signature": {
+      "name": "Painkiller",
+      "kicker": "The BVI classic",
+      "text": "Dark rum, pineapple, orange and cream of coconut, finished with fresh nutmeg — the drink most associated with these islands, and the Soggy Dollar Bar on Jost Van Dyke."
+    },
+    "cocktails": [
+      {
+        "name": "Painkiller",
+        "note": "The BVI classic",
+        "featured": true
+      },
+      {
+        "name": "Mudslide",
+        "note": "Vodka, Irish cream, coffee liqueur"
+      },
+      {
+        "name": "Bloody Mary",
+        "note": "Vodka and Bloody Mary mix"
+      },
+      {
+        "name": "Margarita",
+        "note": "Blanco tequila, triple sec, lime"
+      },
+      {
+        "name": "Caribbean rum punch",
+        "note": "Dark and white rum"
+      },
+      {
+        "name": "Mojito",
+        "note": "White rum and fresh lime"
+      },
+      {
+        "name": "Aperol spritz",
+        "note": "With Prosecco"
+      },
+      {
+        "name": "Gin & tonic",
+        "note": "Crisp and simple"
+      },
+      {
+        "name": "Frosé",
+        "note": "If possible — subject to crew capability",
+        "maybe": true
+      }
+    ],
+    "beer": [
+      "Corona",
+      "Michelob Ultra",
+      "Local Caribbean lager",
+      "American pale ale"
+    ],
+    "spirits": [
+      "Dark rum",
+      "White rum",
+      "Vodka",
+      "Blanco tequila",
+      "Gin",
+      "Bourbon",
+      "Irish cream",
+      "Coffee liqueur",
+      "Triple sec"
+    ],
+    "spiritsNote": "Bloody Mary mix as needed.",
+    "wine": [
+      {
+        "name": "Sauvignon Blanc",
+        "note": "White"
+      },
+      {
+        "name": "Pinot Grigio",
+        "note": "White"
+      },
+      {
+        "name": "Prosecco",
+        "note": "Glera"
+      },
+      {
+        "name": "Rosé",
+        "note": "For frosé, if available"
+      }
+    ],
+    "wineRegions": "New Zealand, Italy, France, California (or similar)",
+    "wineNote": "No red wine requested.",
+    "barNote": "Standard included bar and wines — no premium upgrades without approval.",
+    "nonAlcoholic": [
+      "Purified still water",
+      "Sparkling water",
+      "Diet Coke",
+      "Coke",
+      "Sprite",
+      "Ginger ale",
+      "Lemon & lime seltzer",
+      "Club soda",
+      "Lemonade",
+      "Iced tea",
+      "Orange juice",
+      "Cranberry juice",
+      "Fresh lime",
+      "Coffee (regular & decaf)",
+      "Milk",
+      "Electrolyte drinks",
+      "Celsius (peach & orange)"
+    ],
+    "waterNote": "Most crewed yachts avoid single-use plastic and make fresh purified water aboard."
+  },
+  "travelPublic": [
+    {
+      "date": "Jan 3",
+      "title": "Travel day",
+      "text": "Fly to the Virgin Islands and settle in on Tortola."
+    },
+    {
+      "date": "Jan 5",
+      "title": "Charter begins",
+      "text": "Board Andiamo Tutti in the West End area of Tortola."
+    },
+    {
+      "date": "Jan 10",
+      "title": "Charter ends",
+      "text": "Morning disembarkation and transfers home."
+    }
+  ],
+  "travelPublicNote": "Exact flights, transfers and lodging are shared privately with guests."
+}

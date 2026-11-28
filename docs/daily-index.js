@@ -1,0 +1,1 @@
+window.BVI_DAYS = {"2027-01-03": "St. Thomas → Tortola", "2027-01-04": "Tortola", "2027-01-05": "Norman Island", "2027-01-06": "Cooper Island", "2027-01-07": "Virgin Gorda", "2027-01-08": "Marina Cay", "2027-01-09": "Jost Van Dyke", "2027-01-10": "West End"};

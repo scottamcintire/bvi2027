@@ -1,0 +1,178 @@
+[
+  {
+    "date": "2027-01-03",
+    "place": "St. Thomas → Tortola",
+    "anchorage": "Fort Recovery",
+    "highlights": [
+      "Delta DL2470: depart Boston 8:21 AM; arrive St. Thomas 1:25 PM local",
+      "Water taxi to Tortola — pickup details TBD",
+      "Settle in at Fort Recovery"
+    ],
+    "optional": [],
+    "lead": "Travel day",
+    "status": "Proposed",
+    "schedule": [],
+    "captainNotes": "",
+    "updated": ""
+  },
+  {
+    "date": "2027-01-04",
+    "place": "Tortola",
+    "anchorage": "Fort Recovery",
+    "highlights": [
+      "Day at leisure on Tortola",
+      "Prepare for boarding the following day"
+    ],
+    "optional": [],
+    "lead": "Free day — plans TBD",
+    "status": "Proposed",
+    "schedule": [],
+    "captainNotes": "",
+    "updated": ""
+  },
+  {
+    "day": 1,
+    "date": "2027-01-05",
+    "label": "Tue · Jan 5",
+    "place": "Norman Island",
+    "anchorage": "The Bight",
+    "underway": "~1–1.5 hr",
+    "lead": "Board the yacht and sail to The Bight.",
+    "highlights": [
+      "Welcome aboard Andiamo Tutti",
+      "Lunch aboard, depending on boarding time",
+      "Snorkel the Norman Island Caves",
+      "Sunset and dinner aboard"
+    ],
+    "optional": [
+      "The Willy T floating bar"
+    ],
+    "lat": 18.3147,
+    "lon": -64.6188,
+    "status": "Proposed",
+    "schedule": [],
+    "captainNotes": "",
+    "updated": ""
+  },
+  {
+    "day": 2,
+    "date": "2027-01-06",
+    "label": "Wed · Jan 6",
+    "place": "Cooper Island",
+    "anchorage": "Manchioneel Bay",
+    "underway": "~1.5–2 hr",
+    "lead": "Snorkeling and Cooper Island Beach Club.",
+    "highlights": [
+      "Snorkel The Indians",
+      "Swim and paddleboard",
+      "Cocktails at Cooper Island Beach Club",
+      "Sunset"
+    ],
+    "optional": [
+      "Salt Island and the wreck of the RMS Rhone, if conditions and activity suitability allow"
+    ],
+    "lat": 18.3859,
+    "lon": -64.5118,
+    "status": "Proposed",
+    "schedule": [],
+    "captainNotes": "",
+    "updated": ""
+  },
+  {
+    "day": 3,
+    "date": "2027-01-07",
+    "label": "Thu · Jan 7",
+    "place": "Virgin Gorda",
+    "anchorage": "North Sound",
+    "underway": "~2–3 hr",
+    "lead": "Visit The Baths early, then sail to North Sound.",
+    "highlights": [
+      "Early visit to The Baths — granite grottoes and Devil's Bay",
+      "Saba Rock",
+      "Bitter End Yacht Club",
+      "Dinner aboard"
+    ],
+    "optional": [
+      "Tarpon feeding, subject to schedule"
+    ],
+    "note": "If sea conditions prevent safe water access at The Baths, land access via Spanish Town.",
+    "lat": 18.5031,
+    "lon": -64.3578,
+    "status": "Proposed",
+    "schedule": [],
+    "captainNotes": "",
+    "updated": ""
+  },
+  {
+    "day": 4,
+    "date": "2027-01-08",
+    "label": "Fri · Jan 8",
+    "place": "Marina Cay",
+    "anchorage": "or a sheltered nearby anchorage",
+    "underway": "~1.5–2 hr",
+    "lead": "Flexible day for swimming, snorkeling and relaxing.",
+    "highlights": [
+      "Water sports",
+      "Lunch aboard",
+      "Relax on the boat",
+      "Dinner aboard"
+    ],
+    "optional": [
+      "Reef snorkeling at The Dogs"
+    ],
+    "note": "Flexible day.",
+    "lat": 18.461,
+    "lon": -64.5253,
+    "status": "Proposed",
+    "schedule": [],
+    "captainNotes": "",
+    "updated": ""
+  },
+  {
+    "day": 5,
+    "date": "2027-01-09",
+    "label": "Sat · Jan 9",
+    "place": "Jost Van Dyke",
+    "anchorage": "Great Harbour",
+    "underway": "~2–3 hr",
+    "lead": "Beach stops and bars, conditions permitting.",
+    "highlights": [
+      "Final dinner aboard"
+    ],
+    "optional": [
+      "Monkey Point",
+      "Sandy Spit",
+      "White Bay and a Soggy Dollar Painkiller",
+      "Foxy's, if desired"
+    ],
+    "note": "We may spend the final night in Soper's Hole instead if the next morning's transfer requires it.",
+    "lat": 18.443,
+    "lon": -64.7513,
+    "status": "Proposed",
+    "schedule": [],
+    "captainNotes": "",
+    "updated": ""
+  },
+  {
+    "day": 6,
+    "date": "2027-01-10",
+    "label": "Sun · Jan 10",
+    "place": "West End",
+    "anchorage": "Return to Tortola",
+    "underway": "~45–60 min",
+    "lead": "Breakfast and return to West End.",
+    "highlights": [
+      "Early breakfast",
+      "Disembarkation",
+      "Transfer coordinated for flights"
+    ],
+    "optional": [],
+    "note": "About 45–60 minutes underway if departing Great Harbour. Captain to optimize the actual route and timing.",
+    "lat": 18.3875,
+    "lon": -64.7013,
+    "status": "Proposed",
+    "schedule": [],
+    "captainNotes": "",
+    "updated": ""
+  }
+]
